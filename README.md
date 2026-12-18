@@ -1,16 +1,17 @@
-## Hi there 👋
+<img src="https://raw.githubusercontent.com/DEENA-006/DEENA-006/main/assets/hero.svg" width="100%" alt="Hero">
 
-<!--
-**DEENA-006/DEENA-006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://raw.githubusercontent.com/DEENA-006/DEENA-006/main/assets/skills.svg" width="100%" alt="Skills">
 
-Here are some ideas to get you started:
+## 🔗 Things I've built
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does | Focus |
+|---|---|---|
+| [Project One](https://github.com/DEENA-006/project-one) | One-line description | Full-Stack |
+| [Project Two](https://github.com/DEENA-006/project-two) | One-line description | AI / ML |
+| [Project Three](https://github.com/DEENA-006/project-three) | One-line description | Web |
+
+<img src="https://raw.githubusercontent.com/DEENA-006/DEENA-006/main/assets/card.svg" width="100%" alt="Stats">
+
+<img src="https://raw.githubusercontent.com/DEENA-006/DEENA-006/main/assets/connect.svg" width="100%" alt="Connect">
+
+[Instagram](https://instagram.com/DEENA-006) · [LinkedIn](https://linkedin.com/in/DEENA-006) · [GitHub](https://github.com/DEENA-006) · [Email](mailto:you@gmail.com)
