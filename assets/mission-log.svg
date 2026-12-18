@@ -34,7 +34,7 @@
 
   <!-- 4 Luminous Nodes & Mission Lines -->
   <circle class="n1" cx="40" cy="44" r="6" fill="#00F5D4"/>
-  <text class="mono" x="64" y="48" font-size="12.5" font-weight="700" fill="#00F5D4">CURRENTLY BUILDING: <tspan class="sans" font-weight="400" fill="#E2E8F0">Grantly (Next.js Scholarship Platform) &amp; FitBuddy (Gemini AI)</tspan></text>
+  <text class="mono" x="64" y="48" font-size="12.5" font-weight="700" fill="#00F5D4">CURRENTLY BUILDING: <tspan class="sans" font-weight="400" fill="#E2E8F0">Money_Manager (TypeScript), Grantly &amp; FitBuddy (Gemini AI)</tspan></text>
 
   <circle class="n2" cx="40" cy="76" r="6" fill="#38BDF8"/>
   <text class="mono" x="64" y="80" font-size="12.5" font-weight="700" fill="#38BDF8">EXPLORING: <tspan class="sans" font-weight="400" fill="#E2E8F0">GenAI workflows, Progressive Web Apps (PWAs) &amp; Arduino IoT</tspan></text>

@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://deena-006.github.io"><img src="https://img.shields.io/badge/Portfolio-deena--006.github.io-161B22?style=for-the-badge&logo=googlechrome&logoColor=00F5D4&labelColor=161B22" alt="Portfolio"></a>
+  <a href="https://github.com/DEENA-006/pip-dream-portfolio"><img src="https://img.shields.io/badge/Portfolio-pip--dream--portfolio-161B22?style=for-the-badge&logo=googlechrome&logoColor=00F5D4&labelColor=161B22" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/deenadhayalan-v-a91785343/"><img src="https://img.shields.io/badge/LinkedIn-deenadhayalan--v-161B22?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=161B22" alt="LinkedIn"></a>
   <a href="https://github.com/DEENA-006"><img src="https://img.shields.io/badge/GitHub-DEENA--006-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=161B22" alt="GitHub"></a>
   <a href="https://www.instagram.com/_2k_genz_/"><img src="https://img.shields.io/badge/Instagram-@__2k__genz__-161B22?style=for-the-badge&logo=instagram&logoColor=F472B6&labelColor=161B22" alt="Instagram"></a>
@@ -38,8 +38,8 @@
   <a href="https://github.com/DEENA-006/FitBuddy"><img src="assets/project-fitbuddy.svg" width="49%" alt="FitBuddy"></a>
 </p>
 <p align="center">
+  <a href="https://github.com/DEENA-006/Money_Manager"><img src="assets/project-money-manager.svg" width="49%" alt="Money Manager"></a>
   <a href="https://github.com/DEENA-006/Resume-evaluator-AI"><img src="assets/project-resume-ai.svg" width="49%" alt="Resume Evaluator AI"></a>
-  <a href="https://github.com/DEENA-006/smart-qr-visitor-system"><img src="assets/project-qr-visitor.svg" width="49%" alt="Smart QR Visitor System"></a>
 </p>
 
 <!-- 6. RETRO PIXEL SNAKE & LIVE WIDGETS (BORDERLESS ROW) -->
