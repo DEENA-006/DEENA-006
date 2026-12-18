@@ -1,17 +1,12 @@
-<img src="https://raw.githubusercontent.com/DEENA-006/DEENA-006/main/assets/hero.svg" width="100%" alt="Hero">
+<img src="https://raw.githubusercontent.com/DEENA-006/DEENA-006/main/assets/profile-card.svg" width="100%" alt="Deenadhayalan V - GitHub Profile Dashboard">
 
-<img src="https://raw.githubusercontent.com/DEENA-006/DEENA-006/main/assets/skills.svg" width="100%" alt="Skills">
+## Things I've built
 
-## 🔗 Things I've built
-
-| Project | What it does | Focus |
-|---|---|---|
-| [Project One](https://github.com/DEENA-006/project-one) | One-line description | Full-Stack |
-| [Project Two](https://github.com/DEENA-006/project-two) | One-line description | AI / ML |
-| [Project Three](https://github.com/DEENA-006/project-three) | One-line description | Web |
-
-<img src="https://raw.githubusercontent.com/DEENA-006/DEENA-006/main/assets/card.svg" width="100%" alt="Stats">
-
-<img src="https://raw.githubusercontent.com/DEENA-006/DEENA-006/main/assets/connect.svg" width="100%" alt="Connect">
+| Project | Description | Focus | Repo |
+|---|---|---|---|
+| **Grantly** | Next.js scholarship discovery and application platform | Full-Stack Web | [DEENA-006/Grantly](https://github.com/DEENA-006/Grantly) |
+| **FitBuddy** | Gemini AI-powered fitness and nutrition assistant | GenAI &amp; Health | [DEENA-006/FitBuddy](https://github.com/DEENA-006/FitBuddy) |
+| **AI Study Assistant** | Educational PWA chatbot for interactive learning | PWA &amp; GenAI | [DEENA-006/AI-Study-Assistant](https://github.com/DEENA-006/AI-Study-Assistant) |
+| **AI Lab Record Writer** | Automated C++/Java code-to-documentation generator | Automation &amp; AI | [DEENA-006/AI-Lab-Record-Writer](https://github.com/DEENA-006/AI-Lab-Record-Writer) |
 
 [Instagram](https://www.instagram.com/_2k_genz_/) · [LinkedIn](https://www.linkedin.com/in/deenadhayalan-v-a91785343/) · [GitHub](https://github.com/DEENA-006) · [Email](mailto:deenadayalanv2@gmail.com)
