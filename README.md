@@ -14,4 +14,4 @@
 
 <img src="https://raw.githubusercontent.com/DEENA-006/DEENA-006/main/assets/connect.svg" width="100%" alt="Connect">
 
-[Instagram](https://instagram.com/DEENA-006) · [LinkedIn](https://linkedin.com/in/DEENA-006) · [GitHub](https://github.com/DEENA-006) · [Email](mailto:you@gmail.com)
+[Instagram](https://www.instagram.com/_2k_genz_/) · [LinkedIn](https://www.linkedin.com/in/deenadhayalan-v-a91785343/) · [GitHub](https://github.com/DEENA-006) · [Email](mailto:deenadayalanv2@gmail.com)
