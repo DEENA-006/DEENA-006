@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 164" width="540" height="164" role="img" aria-label="Retro Pixel Contribution Snake">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&amp;display=swap');
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; }
+    @keyframes crawl { 0% { transform: translateX(0px); } 50% { transform: translateX(170px); } 100% { transform: translateX(0px); } }
+    .snake { animation: crawl 6.5s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .snake { animation: none; } }
+  </style>
+  <rect x="2" y="2" width="536" height="160" rx="14" fill="#161B22" fill-opacity="0.9" stroke="#30363D" stroke-width="1.4"/>
+  <text class="mono" x="20" y="28" font-size="11" font-weight="700" fill="#39D353">CONTRIBUTION SNAKE · DEENA-006</text>
+
+  <g transform="translate(20 44)">
+    <g fill="#0E4429">
+      <rect x="0" y="0" width="14" height="14" rx="3"/><rect x="20" y="0" width="14" height="14" rx="3"/><rect x="40" y="0" width="14" height="14" rx="3"/><rect x="60" y="0" width="14" height="14" rx="3"/><rect x="80" y="0" width="14" height="14" rx="3"/><rect x="100" y="0" width="14" height="14" rx="3"/><rect x="120" y="0" width="14" height="14" rx="3"/><rect x="140" y="0" width="14" height="14" rx="3"/><rect x="160" y="0" width="14" height="14" rx="3"/><rect x="180" y="0" width="14" height="14" rx="3"/><rect x="200" y="0" width="14" height="14" rx="3"/><rect x="220" y="0" width="14" height="14" rx="3"/><rect x="240" y="0" width="14" height="14" rx="3"/><rect x="260" y="0" width="14" height="14" rx="3"/><rect x="280" y="0" width="14" height="14" rx="3"/><rect x="300" y="0" width="14" height="14" rx="3"/><rect x="320" y="0" width="14" height="14" rx="3"/><rect x="340" y="0" width="14" height="14" rx="3"/><rect x="360" y="0" width="14" height="14" rx="3"/><rect x="380" y="0" width="14" height="14" rx="3"/><rect x="400" y="0" width="14" height="14" rx="3"/><rect x="420" y="0" width="14" height="14" rx="3"/><rect x="440" y="0" width="14" height="14" rx="3"/><rect x="460" y="0" width="14" height="14" rx="3"/><rect x="480" y="0" width="14" height="14" rx="3"/>
+    </g>
+    <g fill="#006D32" transform="translate(0 22)">
+      <rect x="0" y="0" width="14" height="14" rx="3"/><rect x="20" y="0" width="14" height="14" rx="3"/><rect x="40" y="0" width="14" height="14" rx="3"/><rect x="60" y="0" width="14" height="14" rx="3"/><rect x="80" y="0" width="14" height="14" rx="3"/><rect x="100" y="0" width="14" height="14" rx="3"/><rect x="120" y="0" width="14" height="14" rx="3"/><rect x="140" y="0" width="14" height="14" rx="3"/><rect x="160" y="0" width="14" height="14" rx="3"/><rect x="180" y="0" width="14" height="14" rx="3"/><rect x="200" y="0" width="14" height="14" rx="3"/><rect x="220" y="0" width="14" height="14" rx="3"/><rect x="240" y="0" width="14" height="14" rx="3"/><rect x="260" y="0" width="14" height="14" rx="3"/><rect x="280" y="0" width="14" height="14" rx="3"/><rect x="300" y="0" width="14" height="14" rx="3"/><rect x="320" y="0" width="14" height="14" rx="3"/><rect x="340" y="0" width="14" height="14" rx="3"/><rect x="360" y="0" width="14" height="14" rx="3"/><rect x="380" y="0" width="14" height="14" rx="3"/><rect x="400" y="0" width="14" height="14" rx="3"/><rect x="420" y="0" width="14" height="14" rx="3"/><rect x="440" y="0" width="14" height="14" rx="3"/><rect x="460" y="0" width="14" height="14" rx="3"/><rect x="480" y="0" width="14" height="14" rx="3"/>
+    </g>
+    <g fill="#26A641" transform="translate(0 44)">
+      <rect x="0" y="0" width="14" height="14" rx="3"/><rect x="20" y="0" width="14" height="14" rx="3"/><rect x="40" y="0" width="14" height="14" rx="3"/><rect x="60" y="0" width="14" height="14" rx="3"/><rect x="80" y="0" width="14" height="14" rx="3"/><rect x="100" y="0" width="14" height="14" rx="3"/><rect x="120" y="0" width="14" height="14" rx="3"/><rect x="140" y="0" width="14" height="14" rx="3"/><rect x="160" y="0" width="14" height="14" rx="3"/><rect x="180" y="0" width="14" height="14" rx="3"/><rect x="200" y="0" width="14" height="14" rx="3"/><rect x="220" y="0" width="14" height="14" rx="3"/><rect x="240" y="0" width="14" height="14" rx="3"/><rect x="260" y="0" width="14" height="14" rx="3"/><rect x="280" y="0" width="14" height="14" rx="3"/><rect x="300" y="0" width="14" height="14" rx="3"/><rect x="320" y="0" width="14" height="14" rx="3"/><rect x="340" y="0" width="14" height="14" rx="3"/><rect x="360" y="0" width="14" height="14" rx="3"/><rect x="380" y="0" width="14" height="14" rx="3"/><rect x="400" y="0" width="14" height="14" rx="3"/><rect x="420" y="0" width="14" height="14" rx="3"/><rect x="440" y="0" width="14" height="14" rx="3"/><rect x="460" y="0" width="14" height="14" rx="3"/><rect x="480" y="0" width="14" height="14" rx="3"/>
+    </g>
+    <g fill="#0E4429" transform="translate(0 66)">
+      <rect x="0" y="0" width="14" height="14" rx="3"/><rect x="20" y="0" width="14" height="14" rx="3"/><rect x="40" y="0" width="14" height="14" rx="3"/><rect x="60" y="0" width="14" height="14" rx="3"/><rect x="80" y="0" width="14" height="14" rx="3"/><rect x="100" y="0" width="14" height="14" rx="3"/><rect x="120" y="0" width="14" height="14" rx="3"/><rect x="140" y="0" width="14" height="14" rx="3"/><rect x="160" y="0" width="14" height="14" rx="3"/><rect x="180" y="0" width="14" height="14" rx="3"/><rect x="200" y="0" width="14" height="14" rx="3"/><rect x="220" y="0" width="14" height="14" rx="3"/><rect x="240" y="0" width="14" height="14" rx="3"/><rect x="260" y="0" width="14" height="14" rx="3"/><rect x="280" y="0" width="14" height="14" rx="3"/><rect x="300" y="0" width="14" height="14" rx="3"/><rect x="320" y="0" width="14" height="14" rx="3"/><rect x="340" y="0" width="14" height="14" rx="3"/><rect x="360" y="0" width="14" height="14" rx="3"/><rect x="380" y="0" width="14" height="14" rx="3"/><rect x="400" y="0" width="14" height="14" rx="3"/><rect x="420" y="0" width="14" height="14" rx="3"/><rect x="440" y="0" width="14" height="14" rx="3"/><rect x="460" y="0" width="14" height="14" rx="3"/><rect x="480" y="0" width="14" height="14" rx="3"/>
+    </g>
+    <g class="snake">
+      <rect x="40" y="44" width="14" height="14" rx="4" fill="#9B5DE5"/>
+      <rect x="60" y="44" width="14" height="14" rx="4" fill="#38BDF8"/>
+      <rect x="80" y="44" width="14" height="14" rx="4" fill="#00F5D4"/>
+      <rect x="100" y="22" width="14" height="14" rx="4" fill="#39D353"/>
+      <rect x="120" y="22" width="14" height="14" rx="4" fill="#39D353"/>
+      <rect x="140" y="22" width="14" height="14" rx="4" fill="#00F5D4"/>
+      <circle cx="149" cy="26" r="1.5" fill="#0D1117"/><circle cx="149" cy="32" r="1.5" fill="#0D1117"/>
+    </g>
+  </g>
+  <text class="mono" x="20" y="146" font-size="9.5" fill="#8B949E">Automated via platane/snk GitHub Action · .github/workflows/snake.yml</text>
+</svg>
