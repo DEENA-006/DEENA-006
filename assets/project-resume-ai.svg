@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 148" width="480" height="148" role="img" aria-label="Resume Evaluator AI Repository Card">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&amp;family=Plus+Jakarta+Sans:wght@400;600&amp;family=JetBrains+Mono:wght@600&amp;display=swap');
+    .disp { font-family: 'Space Grotesk', 'Bahnschrift', 'Trebuchet MS', sans-serif; }
+    .sans { font-family: 'Plus Jakarta Sans', 'IBM Plex Sans', 'Trebuchet MS', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; }
+  </style>
+  <rect x="2" y="2" width="476" height="144" rx="12" fill="#161B22" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1.4"/>
+  <g transform="translate(22 22)" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="8" x2="16" y2="8"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="12" y2="16"/>
+  </g>
+  <text class="disp" x="54" y="38" font-size="19" font-weight="700" fill="#7DD3FC">Resume Evaluator AI</text>
+  <text class="mono" x="456" y="36" text-anchor="end" font-size="11" font-weight="600" fill="#8B949E">Open Repo →</text>
+  <text class="sans" x="22" y="68" font-size="13" fill="#E2E8F0">Automated AI resume analyzer for structured ATS &amp; skill feedback.</text>
+  <rect x="22" y="96" width="76" height="28" rx="6" fill="#0D1117" stroke="#3B82F6" stroke-opacity="0.45"/><text class="mono" x="60" y="114" text-anchor="middle" font-size="11" font-weight="600" fill="#60A5FA">Python</text>
+  <rect x="108" y="96" width="78" height="28" rx="6" fill="#0D1117" stroke="#38BDF8" stroke-opacity="0.45"/><text class="mono" x="147" y="114" text-anchor="middle" font-size="11" font-weight="600" fill="#7DD3FC">GenAI</text>
+  <rect x="196" y="96" width="68" height="28" rx="6" fill="#0D1117" stroke="#30363D"/><text class="mono" x="230" y="114" text-anchor="middle" font-size="11" font-weight="600" fill="#CBD5E1">LLMs</text>
+</svg>
