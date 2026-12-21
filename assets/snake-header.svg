@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="42" viewBox="0 0 896 42" role="img" aria-label="Contribution Activity">
+  <rect x="0.75" y="0.75" width="894.5" height="40.5" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <circle cx="24" cy="21" r="4" fill="#10b981" />
+  <text x="38" y="25.5" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" font-weight="600">Contribution Activity</text>
+  <text x="872" y="25" text-anchor="end" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="500" letter-spacing="0.8">DAILY AUTOMATED GRAPH</text>
+</svg>
