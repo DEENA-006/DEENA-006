@@ -14,10 +14,10 @@ jobs:
           outputs: |
             dist/github-snake.svg?palette=github-light&color_snake=#059669
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#34d399&color_dots=#161b22,#064e3b,#047857,#10b981,#34d399
-      - name: Wrap snake in Bento card and build views pill
+      - name: Frame snake in Bento card and build views pill
         run: |
           python3 - <<'PY'
-          import os, re, urllib.request
+          import re, urllib.request
 
           def wrap_snake(path, dark=True):
               with open(path, "r", encoding="utf-8") as f:
@@ -25,20 +25,13 @@ jobs:
               m_vb = re.search(r'viewBox="([^"]+)"', raw)
               parts = [float(x) for x in m_vb.group(1).split()] if m_vb else [0, 0, 880, 192]
               vx, vy, vw, vh = parts
-              pad_x, top_h, pad_b = 18, 50, 10
-              out_w, out_h = int(round(vw + pad_x * 2)), int(round(vh + top_h + pad_b))
+              pad_x, pad_t, pad_b = 18, 12, 8
+              out_w, out_h = int(round(vw + pad_x * 2)), int(round(vh + pad_t + pad_b))
               bg = "#161b22" if dark else "#f6f8fa"
               border = "#30363d" if dark else "#d0d7de"
-              title_c = "#f0f6fc" if dark else "#1f2328"
-              meta_c = "#6e7681" if dark else "#656d76"
-              dot_c = "#10b981" if dark else "#059669"
-              inner = re.sub(r'^<svg\b[^>]*>', f'<svg x="{pad_x}" y="{top_h}" width="{vw}" height="{vh}" viewBox="{vx} {vy} {vw} {vh}">', raw.strip(), count=1)
-              card = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{out_w}" height="{out_h}" viewBox="0 0 {out_w} {out_h}" role="img" aria-label="Contribution Activity">
+              inner = re.sub(r'^<svg\b[^>]*>', f'<svg x="{pad_x}" y="{pad_t}" width="{vw}" height="{vh}" viewBox="{vx} {vy} {vw} {vh}">', raw.strip(), count=1)
+              card = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{out_w}" height="{out_h}" viewBox="0 0 {out_w} {out_h}" role="img" aria-label="Contribution Snake">
             <rect x="0.75" y="0.75" width="{out_w - 1.5}" height="{out_h - 1.5}" rx="12" fill="{bg}" stroke="{border}" stroke-width="1" />
-            <circle cx="24" cy="24" r="4" fill="{dot_c}" />
-            <text x="38" y="28.5" fill="{title_c}" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" font-weight="600">Contribution Activity</text>
-            <text x="{out_w - 22}" y="28" text-anchor="end" fill="{meta_c}" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="500" letter-spacing="0.8">DAILY AUTOMATED GRAPH</text>
-            <line x1="20" y1="45" x2="{out_w - 20}" y2="45" stroke="{border}" />
             {inner}
           </svg>'''
               with open(path, "w", encoding="utf-8") as f:
@@ -47,7 +40,7 @@ jobs:
           wrap_snake("dist/github-snake-dark.svg", dark=True)
           wrap_snake("dist/github-snake.svg", dark=False)
 
-          count = "34"
+          count = "43"
           try:
               req = urllib.request.Request("https://komarev.com/ghpvc/?username=DEENA-006&style=flat", headers={"User-Agent": "Mozilla/5.0"})
               svg = urllib.request.urlopen(req, timeout=10).read().decode("utf-8", errors="ignore")
