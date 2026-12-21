@@ -20,11 +20,11 @@
 
 ### 📊 GitHub Stats
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=DEENA-006&show_icons=true&theme=github_dark&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DEENA-006&layout=donut&theme=github_dark&hide_border=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=DEENA-006&show_icons=true&hide_border=false&bg_color=00000000&border_color=30363d&border_radius=12&title_color=58a6ff&text_color=c9d1d9&icon_color=39d353&ring_color=39d353" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DEENA-006&layout=donut&bg_color=00000000&border_color=30363d&border_radius=12&title_color=58a6ff&text_color=c9d1d9" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=DEENA-006&theme=github-dark-blue&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=DEENA-006&background=00000000&border=30363d&border_radius=12&ring=39d353&fire=f78166&currStreakNum=f0f6fc&currStreakLabel=58a6ff&sideNums=f0f6fc&sideLabels=58a6ff&dates=8b949e&stroke=30363d" />
 </p>
 
 ### 🐍 Contribution Snake
