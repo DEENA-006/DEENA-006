@@ -1,31 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="216" viewBox="0 0 440 216" role="img" aria-label="About Me">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="228" viewBox="0 0 440 228" role="img" aria-label="About Me">
   <defs>
     <linearGradient id="card-hi" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#10b981" stop-opacity="0" />
-      <stop offset="50%" stop-color="#10b981" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.65" />
       <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
     </linearGradient>
   </defs>
-  <rect x="0.75" y="0.75" width="438.5" height="214.5" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <rect x="0.75" y="0.75" width="438.5" height="226.5" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1" />
   <rect x="48" y="1.25" width="344" height="1" rx="0.5" fill="url(#card-hi)" />
 
-  <g transform="translate(24, 18)" fill="none" stroke="#10b981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(22, 18)" fill="none" stroke="#10b981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
     <path d="M8 2v2M8 12v2M2 8h2M12 8h2M3.8 3.8l1.4 1.4M10.8 10.8l1.4 1.4M12.2 3.8l-1.4 1.4M5.2 10.8l-1.4 1.4" />
     <circle cx="8" cy="8" r="2.2" />
   </g>
-  <text x="48" y="31" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600">About Me</text>
-  <text x="416" y="30" text-anchor="end" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10" font-weight="500" letter-spacing="0.8">PROFILE</text>
-  <line x1="24" y1="48" x2="416" y2="48" stroke="#30363d" />
+  <text x="46" y="32" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16" font-weight="600">About Me</text>
+  <text x="418" y="31" text-anchor="end" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="500" letter-spacing="0.8">PROFILE</text>
+  <line x1="22" y1="49" x2="418" y2="49" stroke="#30363d" />
 
-  <text x="24" y="82" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="500" letter-spacing="0.8">BUILDING</text>
-  <text x="118" y="82" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="400">AI-powered full-stack web apps</text>
+  <g transform="translate(22, 72)" fill="none" stroke="#10b981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="7.5 1.5 13.5 4.8 7.5 8 1.5 4.8 7.5 1.5" />
+    <polyline points="1.5 8 7.5 11.2 13.5 8" />
+    <polyline points="1.5 11.2 7.5 14.5 13.5 11.2" />
+  </g>
+  <text x="44" y="84" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11" font-weight="500" letter-spacing="0.7">BUILDING</text>
+  <text x="118" y="84" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400">AI-powered full-stack web apps</text>
 
-  <text x="24" y="116" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="500" letter-spacing="0.8">STACK</text>
-  <text x="118" y="116" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="400">Next.js, TypeScript, Python, C++ &amp; Java</text>
+  <g transform="translate(22, 108)" fill="none" stroke="#34d399" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="5 4 1.5 7.5 5 11" />
+    <polyline points="10 4 13.5 7.5 10 11" />
+    <line x1="8.8" y1="2.5" x2="6.2" y2="12.5" />
+  </g>
+  <text x="44" y="120" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11" font-weight="500" letter-spacing="0.7">STACK</text>
+  <text x="118" y="120" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400">Next.js, TypeScript, Python, C++ &amp; Java</text>
 
-  <text x="24" y="150" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="500" letter-spacing="0.8">FOCUS</text>
-  <text x="118" y="150" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="400">Applied AI Systems &amp; Cyber Security</text>
+  <g transform="translate(22, 144)" fill="none" stroke="#10b981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7.5 1.5 13 3.8v3.7c0 3.4-2.3 6.1-5.5 7-3.2-.9-5.5-3.6-5.5-7V3.8l5.5-2.3Z" />
+    <polyline points="5.2 7.8 6.8 9.4 10 6.2" />
+  </g>
+  <text x="44" y="156" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11" font-weight="500" letter-spacing="0.7">FOCUS</text>
+  <text x="118" y="156" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400">Applied AI Systems &amp; Cyber Security</text>
 
-  <text x="24" y="184" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="500" letter-spacing="0.8">BEYOND</text>
-  <text x="118" y="184" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="400">DSLR photography &amp; event poster design</text>
+  <g transform="translate(22, 180)" fill="none" stroke="#34d399" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13.5 11.5a1.5 1.5 0 0 1-1.5 1.5H3a1.5 1.5 0 0 1-1.5-1.5V5.2A1.5 1.5 0 0 1 3 3.7h1.8l1-1.7h3.4l1 1.7H12a1.5 1.5 0 0 1 1.5 1.5Z" />
+    <circle cx="7.5" cy="8.2" r="2.2" />
+  </g>
+  <text x="44" y="192" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11" font-weight="500" letter-spacing="0.7">BEYOND</text>
+  <text x="118" y="192" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400">DSLR photography &amp; event poster design</text>
 </svg>
