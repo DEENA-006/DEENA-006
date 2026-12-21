@@ -1,23 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="180" height="42" viewBox="0 0 180 42" role="img" aria-label="Repositories">
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="38" viewBox="0 0 142 38" role="img" aria-label="Repositories">
   <defs>
-    <linearGradient id="pill-repos-bg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#161b22" />
-      <stop offset="100%" stop-color="#0d1117" />
-    </linearGradient>
-    <linearGradient id="pill-repos-edge" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0" />
-      <stop offset="50%" stop-color="#10b981" stop-opacity="0.7" />
-      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    <linearGradient id="r-hi" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f0f6fc" stop-opacity="0" />
+      <stop offset="50%" stop-color="#f0f6fc" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#f0f6fc" stop-opacity="0" />
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="178" height="40" rx="20" fill="url(#pill-repos-bg)" stroke="#30363d" stroke-width="1.2" />
-  <rect x="24" y="1.4" width="132" height="1" rx="0.5" fill="url(#pill-repos-edge)" />
-  <rect x="30" y="39.5" width="120" height="1" rx="0.5" fill="url(#pill-repos-edge)" fill-opacity="0.35" />
-  <g transform="translate(23, 13)" fill="none" stroke="#10b981" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M2.5 3.5A1.5 1.5 0 0 1 4 2h9.5v11.5H4a1.5 1.5 0 0 0-1.5 1.5V3.5Z" />
-    <path d="M2.5 13.5V14a1.5 1.5 0 0 0 1.5 1.5h9.5" />
-    <path d="M6 5.5h4.5" />
-    <path d="M6 8.5h3" />
+  <rect x="0.75" y="0.75" width="140.5" height="36.5" rx="18.25" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <rect x="20" y="1.25" width="102" height="1" rx="0.5" fill="url(#r-hi)" />
+  <g transform="translate(17, 11.5)" fill="none" stroke="#10b981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2.5 3A1.5 1.5 0 0 1 4 1.5h8.5v11H4a1.5 1.5 0 0 0-1.5 1.5V3Z" />
+    <path d="M2.5 12.5v.5a1.5 1.5 0 0 0 1.5 1.5h8.5" />
+    <path d="M5.5 5h4" />
+    <path d="M5.5 8h2.5" />
   </g>
-  <text x="47" y="25.5" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">REPOSITORIES</text>
+  <text x="39" y="23.5" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" font-weight="500">Repositories</text>
 </svg>
