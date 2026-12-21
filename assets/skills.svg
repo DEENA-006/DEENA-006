@@ -1,76 +1,116 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="216" viewBox="0 0 440 216" role="img" aria-label="Tech Stack">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="228" viewBox="0 0 440 228" role="img" aria-label="Tech Stack">
   <defs>
     <linearGradient id="sk-hi" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#10b981" stop-opacity="0" />
-      <stop offset="50%" stop-color="#10b981" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.65" />
       <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
     </linearGradient>
   </defs>
-  <rect x="0.75" y="0.75" width="438.5" height="214.5" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <rect x="0.75" y="0.75" width="438.5" height="226.5" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1" />
   <rect x="48" y="1.25" width="344" height="1" rx="0.5" fill="url(#sk-hi)" />
 
-  <g transform="translate(24, 18)" fill="none" stroke="#10b981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(22, 18)" fill="none" stroke="#10b981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
     <polyline points="3 12 7 8 3 4" />
     <line x1="9" y1="12.5" x2="14.5" y2="12.5" />
   </g>
-  <text x="48" y="31" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600">Tech Stack</text>
-  <text x="416" y="30" text-anchor="end" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10" font-weight="500" letter-spacing="0.8">CORE</text>
-  <line x1="24" y1="48" x2="416" y2="48" stroke="#30363d" />
+  <text x="46" y="32" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16" font-weight="600">Tech Stack</text>
+  <text x="418" y="31" text-anchor="end" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="500" letter-spacing="0.8">CORE</text>
+  <line x1="22" y1="49" x2="418" y2="49" stroke="#30363d" />
 
-  <text x="24" y="67" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10" font-weight="500" letter-spacing="0.8">FRONTEND</text>
-  <g transform="translate(24, 74)">
-    <rect x="0" y="0" width="92" height="26" rx="6" fill="#0d1117" stroke="#30363d" />
-    <circle cx="12" cy="13" r="2.5" fill="#10b981" />
-    <text x="21" y="17" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="500">React</text>
+  <text x="22" y="69" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="500" letter-spacing="0.8">FRONTEND</text>
+  <g transform="translate(22, 77)">
+    <rect x="0" y="0" width="80" height="28" rx="6" fill="#0d1117" stroke="#30363d" />
+    <g transform="translate(9, 7)" fill="none" stroke="#10b981" stroke-width="1.2">
+      <circle cx="7" cy="7" r="1.4" fill="#10b981" stroke="none" />
+      <ellipse cx="7" cy="7" rx="6.2" ry="2.4" />
+      <ellipse cx="7" cy="7" rx="6.2" ry="2.4" transform="rotate(60 7 7)" />
+      <ellipse cx="7" cy="7" rx="6.2" ry="2.4" transform="rotate(120 7 7)" />
+    </g>
+    <text x="28" y="18.5" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500">React</text>
 
-    <rect x="100" y="0" width="92" height="26" rx="6" fill="#0d1117" stroke="#30363d" />
-    <circle cx="112" cy="13" r="2.5" fill="#10b981" />
-    <text x="121" y="17" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="500">TypeScript</text>
+    <rect x="88" y="0" width="108" height="28" rx="6" fill="#0d1117" stroke="#30363d" />
+    <g transform="translate(97, 7)">
+      <rect x="0.5" y="0.5" width="13" height="13" rx="2.5" fill="#10b981" />
+      <text x="7" y="10.5" text-anchor="middle" fill="#041a13" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="7.5" font-weight="700">TS</text>
+    </g>
+    <text x="116" y="18.5" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500">TypeScript</text>
 
-    <rect x="200" y="0" width="92" height="26" rx="6" fill="#0d1117" stroke="#30363d" />
-    <circle cx="212" cy="13" r="2.5" fill="#e6edf3" />
-    <text x="221" y="17" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="500">Next.js</text>
+    <rect x="204" y="0" width="90" height="28" rx="6" fill="#0d1117" stroke="#30363d" />
+    <g transform="translate(213, 7)">
+      <circle cx="7" cy="7" r="6.5" fill="#e6edf3" />
+      <path d="M4.5 10V4l5.2 6.8M9.5 4v4.2" fill="none" stroke="#0d1117" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <text x="232" y="18.5" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500">Next.js</text>
 
-    <rect x="300" y="0" width="92" height="26" rx="6" fill="#0d1117" stroke="#30363d" />
-    <circle cx="312" cy="13" r="2.5" fill="#34d399" />
-    <text x="321" y="17" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="500">Tailwind</text>
+    <rect x="302" y="0" width="94" height="28" rx="6" fill="#0d1117" stroke="#30363d" />
+    <g transform="translate(311, 7)" fill="#34d399">
+      <path d="M7 2.5C5 2.5 3.8 3.5 3.3 5.5 4 4.5 4.9 4.2 5.9 4.4c.6.1 1 .5 1.5 1 .7.7 1.5 1.5 3.1 1.5 2 0 3.2-1 3.7-3-.7 1-1.6 1.3-2.6 1.1-.6-.1-1-.5-1.5-1C9.4 3.3 8.6 2.5 7 2.5Zm-3.7 5c-2 0-3.2 1-3.7 3 .7-1 1.6-1.3 2.6-1.1.6.1 1 .5 1.5 1 .7.7 1.5 1.5 3.1 1.5 2 0 3.2-1 3.7-3-.7 1-1.6 1.3-2.6 1.1-.6-.1-1-.5-1.5-1-.7-.7-1.5-1.5-3.1-1.5Z" />
+    </g>
+    <text x="330" y="18.5" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500">Tailwind</text>
   </g>
 
-  <text x="24" y="118" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10" font-weight="500" letter-spacing="0.8">BACKEND &amp; AI</text>
-  <g transform="translate(24, 125)">
-    <rect x="0" y="0" width="92" height="26" rx="6" fill="#0d1117" stroke="#30363d" />
-    <circle cx="12" cy="13" r="2.5" fill="#10b981" />
-    <text x="21" y="17" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="500">Node.js</text>
+  <text x="22" y="123" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="500" letter-spacing="0.8">BACKEND &amp; AI</text>
+  <g transform="translate(22, 131)">
+    <rect x="0" y="0" width="92" height="28" rx="6" fill="#0d1117" stroke="#30363d" />
+    <g transform="translate(9, 7)" fill="none" stroke="#10b981" stroke-width="1.35" stroke-linejoin="round">
+      <polygon points="7 1 12.5 4 12.5 10 7 13 1.5 10 1.5 4" />
+      <circle cx="7" cy="7" r="1.6" fill="#10b981" stroke="none" />
+    </g>
+    <text x="28" y="18.5" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500">Node.js</text>
 
-    <rect x="100" y="0" width="92" height="26" rx="6" fill="#0d1117" stroke="#30363d" />
-    <circle cx="112" cy="13" r="2.5" fill="#10b981" />
-    <text x="121" y="17" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="500">Python</text>
+    <rect x="100" y="0" width="88" height="28" rx="6" fill="#0d1117" stroke="#30363d" />
+    <g transform="translate(109, 7)">
+      <path d="M6.8 1C4.3 1 4.5 2.1 4.5 2.1v1.4h2.8v.4H3.2S1.2 3.7 1.2 6.2s1.7 2.5 1.7 2.5h1V7.4s-.1-1.7 1.7-1.7h2.8s1.6 0 1.6-1.6V2.3S10.2 1 6.8 1Zm-1.4.8a.5.5 0 1 1 0 1 .5.5 0 0 1 0-1Z" fill="#10b981" />
+      <path d="M7.2 13c2.5 0 2.3-1.1 2.3-1.1v-1.4H6.7v-.4h4.1s2 .2 2-2.3-1.7-2.5-1.7-2.5h-1v1.3s.1 1.7-1.7 1.7H5.6S4 8.3 4 9.9v1.8S3.8 13 7.2 13Zm1.4-.8a.5.5 0 1 1 0-1 .5.5 0 0 1 0 1Z" fill="#34d399" />
+    </g>
+    <text x="128" y="18.5" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500">Python</text>
 
-    <rect x="200" y="0" width="92" height="26" rx="6" fill="#0d1117" stroke="#30363d" />
-    <circle cx="212" cy="13" r="2.5" fill="#34d399" />
-    <text x="221" y="17" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="500">FastAPI</text>
+    <rect x="196" y="0" width="92" height="28" rx="6" fill="#0d1117" stroke="#30363d" />
+    <g transform="translate(205, 7)">
+      <circle cx="7" cy="7" r="6.5" fill="#10b981" />
+      <polygon points="7.8 2.8 4.4 7.4 7 7.4 6.2 11.2 9.6 6.6 7 6.6" fill="#041a13" />
+    </g>
+    <text x="224" y="18.5" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500">FastAPI</text>
 
-    <rect x="300" y="0" width="92" height="26" rx="6" fill="#0d1117" stroke="#30363d" />
-    <circle cx="312" cy="13" r="2.5" fill="#8b949e" />
-    <text x="321" y="17" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="500">Postgres</text>
+    <rect x="296" y="0" width="100" height="28" rx="6" fill="#0d1117" stroke="#30363d" />
+    <g transform="translate(305, 7)" fill="none" stroke="#e6edf3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="7" cy="3.2" rx="4.8" ry="1.8" />
+      <path d="M2.2 3.2v7.6c0 1 2.1 1.8 4.8 1.8s4.8-.8 4.8-1.8V3.2" />
+      <path d="M2.2 7c0 1 2.1 1.8 4.8 1.8s4.8-.8 4.8-1.8" />
+    </g>
+    <text x="324" y="18.5" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500">Postgres</text>
   </g>
 
-  <text x="24" y="169" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10" font-weight="500" letter-spacing="0.8">SYSTEMS &amp; CLOUD</text>
-  <g transform="translate(24, 176)">
-    <rect x="0" y="0" width="92" height="26" rx="6" fill="#0d1117" stroke="#30363d" />
-    <circle cx="12" cy="13" r="2.5" fill="#8b949e" />
-    <text x="21" y="17" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="500">C++ / Java</text>
+  <text x="22" y="177" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="500" letter-spacing="0.8">SYSTEMS &amp; CLOUD</text>
+  <g transform="translate(22, 185)">
+    <rect x="0" y="0" width="108" height="28" rx="6" fill="#0d1117" stroke="#30363d" />
+    <g transform="translate(9, 7)" fill="none" stroke="#10b981" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="3" width="8" height="8" rx="1.5" />
+      <path d="M5.5 1v2M8.5 1v2M5.5 11v2M8.5 11v2M1 5.5h2M1 8.5h2M11 5.5h2M11 8.5h2" />
+    </g>
+    <text x="28" y="18.5" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" font-weight="500">C++ / Java</text>
 
-    <rect x="100" y="0" width="92" height="26" rx="6" fill="#0d1117" stroke="#30363d" />
-    <circle cx="112" cy="13" r="2.5" fill="#8b949e" />
-    <text x="121" y="17" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="500">Docker</text>
+    <rect x="116" y="0" width="90" height="28" rx="6" fill="#0d1117" stroke="#30363d" />
+    <g transform="translate(125, 7)" fill="#34d399">
+      <rect x="2.5" y="4.5" width="2.4" height="2.2" rx="0.4" />
+      <rect x="5.4" y="4.5" width="2.4" height="2.2" rx="0.4" />
+      <rect x="8.3" y="4.5" width="2.4" height="2.2" rx="0.4" />
+      <rect x="5.4" y="1.8" width="2.4" height="2.2" rx="0.4" />
+      <path d="M1.2 7.5h10.4c1.3 0 1.8-.8 2-1.4-.7-.2-1.4-.1-1.7.3-.1-.4-.3-.9-.8-1.1-.3.5-.3 1.2 0 1.6H1.2c-.3 1.6.3 4.2 3.4 4.7 2.8.5 5.8-.3 7.5-3.1-.4-.6-1-.9-1.6-1Z" />
+    </g>
+    <text x="144" y="18.5" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500">Docker</text>
 
-    <rect x="200" y="0" width="92" height="26" rx="6" fill="#0d1117" stroke="#30363d" />
-    <circle cx="212" cy="13" r="2.5" fill="#8b949e" />
-    <text x="221" y="17" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="500">AWS</text>
+    <rect x="214" y="0" width="78" height="28" rx="6" fill="#0d1117" stroke="#30363d" />
+    <g transform="translate(223, 7)" fill="none" stroke="#e6edf3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 11h6.8a2.4 2.4 0 0 0 .4-4.7A3.4 3.4 0 0 0 4.6 5a2.8 2.8 0 0 0-.6 6Z" />
+    </g>
+    <text x="242" y="18.5" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500">AWS</text>
 
-    <rect x="300" y="0" width="92" height="26" rx="6" fill="#0d1117" stroke="#30363d" />
-    <circle cx="312" cy="13" r="2.5" fill="#e6edf3" />
-    <text x="321" y="17" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="500">Actions</text>
+    <rect x="300" y="0" width="96" height="28" rx="6" fill="#0d1117" stroke="#30363d" />
+    <g transform="translate(309, 7)" fill="none" stroke="#e6edf3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="7" cy="7" r="5.5" />
+      <polygon points="5.8 4.6 9.6 7 5.8 9.4" fill="#10b981" stroke="none" />
+    </g>
+    <text x="328" y="18.5" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500">Actions</text>
   </g>
 </svg>
