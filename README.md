@@ -1,7 +1,7 @@
 <div align="center">
 
-<h1>👋 Hi, I’m Deena dayalan V!</h1>
-<h3>Full-Stack Engineer & Open-Source Creator</h3>
+<h1>👋 Hi, I’m Deenadhayalan V!</h1>
+<p><strong>Full-Stack Engineer &amp; Open-Source Creator</strong></p>
 
 <p>
   <a href="https://pip-dream-portfolio.vercel.app"><img src="https://raw.githubusercontent.com/DEENA-006/DEENA-006/main/assets/btn-portfolio.svg" height="42" alt="Portfolio" /></a>
@@ -12,51 +12,29 @@
 </p>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=DEENA-006&label=Profile%20Views&color=1f6feb&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=DEENA-006&label=Profile%20Views&color=10b981&labelColor=161b22&style=flat" alt="Profile Views" />
+</p>
+
+<p>
+  <img width="48%" src="https://raw.githubusercontent.com/DEENA-006/DEENA-006/main/assets/card.svg" alt="About Me" />
+  &nbsp;
+  <img width="48%" src="https://raw.githubusercontent.com/DEENA-006/DEENA-006/main/assets/skills.svg" alt="Tech Stack" />
+</p>
+
+<p>
+  <img width="48%" alt="Deenadhayalan V's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=DEENA-006&show_icons=true&card_width=520&bg_color=161b22&border_color=30363d&border_radius=14&title_color=58a6ff&text_color=c9d1d9&icon_color=10b981&ring_color=10b981&custom_title=Deenadhayalan%20V%27s%20GitHub%20Stats" />
+  &nbsp;
+  <img width="48%" alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DEENA-006&layout=compact&card_width=400&bg_color=161b22&border_color=30363d&border_radius=14&title_color=58a6ff&text_color=c9d1d9" />
+</p>
+
+<p>
+  <img width="68%" alt="GitHub Streak Stats" src="https://streak-stats.demolab.com/?user=DEENA-006&background=161b22&border=30363d&border_radius=14&ring=10b981&fire=f78166&currStreakNum=f0f6fc&currStreakLabel=58a6ff&sideNums=f0f6fc&sideLabels=58a6ff&dates=8b949e&stroke=30363d" />
 </p>
 
 </div>
 
-<table align="center" width="100%">
-<tr>
-<td width="50%" valign="top">
-
-### ✨ About Me
-
-🔭 Building **AI-powered full-stack web apps & browser utilities**<br/>
-🌱 Learning **Rust & WebGL**<br/>
-💬 Ask me: **React, Node, Architecture**<br/>
-⚡ Fun fact: I love DSLR-style manual photography & designing event posters
-
-</td>
-<td width="50%" valign="top">
-
-### 🛠 Tech Stack
-
-<img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,nodejs,py,postgres,docker,aws,git&theme=dark&perline=5" />
-
-</td>
-</tr>
-</table>
-
-<table align="center" width="100%">
-<tr>
-<td align="center" width="50%">
-<img width="100%" alt="Deena dayalan V's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=DEENA-006&show_icons=true&card_width=520&bg_color=00000000&border_color=30363d&border_radius=14&title_color=58a6ff&text_color=c9d1d9&icon_color=39d353&ring_color=39d353&hide_title=false" />
-</td>
-<td align="center" width="50%">
-<img width="100%" alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DEENA-006&layout=compact&card_width=400&bg_color=00000000&border_color=30363d&border_radius=14&title_color=58a6ff&text_color=c9d1d9" />
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-<img width="70%" alt="GitHub Streak Stats" src="https://streak-stats.demolab.com/?user=DEENA-006&background=00000000&border=30363d&border_radius=14&ring=39d353&fire=f78166&currStreakNum=f0f6fc&currStreakLabel=58a6ff&sideNums=f0f6fc&sideLabels=58a6ff&dates=8b949e&stroke=30363d" />
-</td>
-</tr>
-</table>
-
 ### 🐍 Contribution Snake
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DEENA-006/DEENA-006/output/github-snake-dark.svg">
-  <img alt="snake" src="https://raw.githubusercontent.com/DEENA-006/DEENA-006/output/github-snake.svg">
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/DEENA-006/DEENA-006/output/github-snake.svg">
 </picture>
