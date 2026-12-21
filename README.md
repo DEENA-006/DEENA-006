@@ -8,7 +8,7 @@
 
 <p><img width="48%" src="https://raw.githubusercontent.com/DEENA-006/DEENA-006/main/assets/about.svg?v=1" alt="About Me" />&nbsp;&nbsp;<img width="48%" src="https://raw.githubusercontent.com/DEENA-006/DEENA-006/main/assets/skills.svg?v=4" alt="Tech Stack" /></p>
 
-<p><img width="48%" src="https://raw.githubusercontent.com/DEENA-006/DEENA-006/main/assets/terminal.svg?v=1" alt="Developer CLI Profile" />&nbsp;&nbsp;<img width="48%" src="https://raw.githubusercontent.com/DEENA-006/DEENA-006/main/assets/languages.svg?v=1" alt="Most Used Languages" /></p>
+<p><img width="48%" src="https://raw.githubusercontent.com/DEENA-006/DEENA-006/main/assets/terminal.svg?v=2" alt="Developer CLI Profile" />&nbsp;&nbsp;<img width="48%" src="https://raw.githubusercontent.com/DEENA-006/DEENA-006/main/assets/languages.svg?v=1" alt="Most Used Languages" /></p>
 
 <p><img width="97%" alt="GitHub Streak Stats" src="https://streak-stats.demolab.com/?user=DEENA-006&card_width=880&card_height=170&background=161b22&border=30363d&border_radius=12&stroke=30363d&ring=10b981&fire=34d399&currStreakNum=f0f6fc&currStreakLabel=10b981&sideNums=f0f6fc&sideLabels=8b949e&dates=6e7681" /></p>
 
