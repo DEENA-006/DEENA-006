@@ -1,15 +1,13 @@
-<h1 align="center">👋 Hi, I’m Deena dayalan V!</h1>
-<h3 align="center">Full-Stack Engineer & Open-Source Creator</h3>
-
 <div align="center">
+
+<h1>👋 Hi, I’m Deena dayalan V!</h1>
+<h3>Full-Stack Engineer & Open-Source Creator</h3>
 
 <a href="https://deena-006.github.io"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Portfolio-238636?style=for-the-badge&labelColor=0d1117" /></a>
 <a href="mailto:deenadayalanv2@gmail.com"><img src="https://img.shields.io/badge/%F0%9F%93%A7%20Contact%20me-1f6feb?style=for-the-badge&labelColor=0d1117" /></a>
 <a href="https://github.com/DEENA-006?tab=repositories"><img src="https://img.shields.io/badge/%F0%9F%93%82%20Repositories-8957e5?style=for-the-badge&labelColor=0d1117" /></a>
 
 </div>
-
-<br/>
 
 <table align="center" width="100%">
 <tr>
@@ -19,7 +17,7 @@
 
 🔭 Working on **your current project**<br/>
 🌱 Learning **Rust & WebGL**<br/>
-💬 Ask me about **React, Node, Architecture**<br/>
+💬 Ask me: **React, Node, Architecture**<br/>
 ⚡ Fun fact: I brew artisanal coffee
 
 </td>
@@ -36,7 +34,7 @@
 <table align="center" width="100%">
 <tr>
 <td align="center" width="50%">
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=DEENA-006&show_icons=true&bg_color=00000000&border_color=30363d&border_radius=14&title_color=58a6ff&text_color=c9d1d9&icon_color=39d353&ring_color=39d353&hide_title=false" />
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=DEENA-006&show_icons=true&card_width=520&bg_color=00000000&border_color=30363d&border_radius=14&title_color=58a6ff&text_color=c9d1d9&icon_color=39d353&ring_color=39d353&hide_title=false" />
 </td>
 <td align="center" width="50%">
 <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DEENA-006&layout=compact&card_width=400&bg_color=00000000&border_color=30363d&border_radius=14&title_color=58a6ff&text_color=c9d1d9" />
