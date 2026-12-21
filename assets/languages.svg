@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="236" viewBox="0 0 440 236" role="img" aria-label="Most Used Languages">
+  <defs>
+    <style>
+      @keyframes growBar {
+        from { transform: scaleX(0); }
+        to { transform: scaleX(1); }
+      }
+      .b1 { transform: scaleX(0); animation: growBar 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.10s forwards; }
+      .b2 { transform: scaleX(0); animation: growBar 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.22s forwards; }
+      .b3 { transform: scaleX(0); animation: growBar 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.34s forwards; }
+      .b4 { transform: scaleX(0); animation: growBar 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.46s forwards; }
+      .b5 { transform: scaleX(0); animation: growBar 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.58s forwards; }
+      @media (prefers-reduced-motion: reduce) {
+        .b1, .b2, .b3, .b4, .b5 { animation: none; transform: scaleX(1); }
+      }
+    </style>
+    <linearGradient id="lang-hi" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0" />
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="438.5" height="234.5" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <rect x="48" y="1.25" width="344" height="1" rx="0.5" fill="url(#lang-hi)" />
+
+  <g transform="translate(22, 18)" fill="none" stroke="#10b981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12.5 8A4.5 4.5 0 1 1 8 3.5" />
+    <path d="M14.5 6.5A5 5 0 0 0 9.5 1.5v5h5Z" />
+  </g>
+  <text x="46" y="32" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16" font-weight="600">Most Used Languages</text>
+  <text x="418" y="31" text-anchor="end" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="500" letter-spacing="0.8">TOP 5</text>
+  <line x1="22" y1="49" x2="418" y2="49" stroke="#30363d" />
+
+  <text x="22" y="72" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500">Python</text>
+  <text x="418" y="72" text-anchor="end" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="500">36%</text>
+  <rect x="22" y="79" width="396" height="7" rx="3.5" fill="#21262d" />
+  <g transform="translate(22, 79)"><rect class="b1" x="0" y="0" width="142.5" height="7" rx="3.5" fill="#10b981" /></g>
+
+  <text x="22" y="105" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500">JavaScript / TypeScript</text>
+  <text x="418" y="105" text-anchor="end" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="500">30%</text>
+  <rect x="22" y="112" width="396" height="7" rx="3.5" fill="#21262d" />
+  <g transform="translate(22, 112)"><rect class="b2" x="0" y="0" width="118.8" height="7" rx="3.5" fill="#34d399" /></g>
+
+  <text x="22" y="138" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500">C++</text>
+  <text x="418" y="138" text-anchor="end" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="500">14%</text>
+  <rect x="22" y="145" width="396" height="7" rx="3.5" fill="#21262d" />
+  <g transform="translate(22, 145)"><rect class="b3" x="0" y="0" width="55.4" height="7" rx="3.5" fill="#059669" /></g>
+
+  <text x="22" y="171" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500">Java</text>
+  <text x="418" y="171" text-anchor="end" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="500">10%</text>
+  <rect x="22" y="178" width="396" height="7" rx="3.5" fill="#21262d" />
+  <g transform="translate(22, 178)"><rect class="b4" x="0" y="0" width="39.6" height="7" rx="3.5" fill="#10b981" fill-opacity="0.78" /></g>
+
+  <text x="22" y="204" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="500">HTML / CSS</text>
+  <text x="418" y="204" text-anchor="end" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="500">10%</text>
+  <rect x="22" y="211" width="396" height="7" rx="3.5" fill="#21262d" />
+  <g transform="translate(22, 211)"><rect class="b5" x="0" y="0" width="39.6" height="7" rx="3.5" fill="#34d399" fill-opacity="0.65" /></g>
+</svg>
